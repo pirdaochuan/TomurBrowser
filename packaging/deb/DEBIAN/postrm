@@ -1,0 +1,25 @@
+#!/bin/sh
+# 托木尔浏览器 DEB 卸载后脚本
+# 注意：只清理系统级缓存，绝不删除用户的收藏夹 / 历史 / 设置。
+set -e
+
+case "$1" in
+    remove|purge|upgrade|disappear|failed-upgrade|abort-install|abort-upgrade)
+        if command -v update-desktop-database >/dev/null 2>&1; then
+            update-desktop-database -q /usr/share/applications || true
+        fi
+        if command -v gtk-update-icon-cache >/dev/null 2>&1; then
+            gtk-update-icon-cache -q -t -f /usr/share/icons/hicolor || true
+        fi
+        ;;
+esac
+
+if [ "$1" = "purge" ]; then
+    echo "托木尔浏览器已卸载。"
+    echo "用户数据（收藏夹 / 历史 / 设置 / 已释放的内核）仍保留在 ~/.local/share/TomurBrowser，"
+    echo "如需彻底清理请自行删除该目录。"
+fi
+
+#DEBHELPER#
+
+exit 0

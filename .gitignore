@@ -1,0 +1,30 @@
+# 构建产物
+desktop/target/
+android/build/
+android/app/build/
+android/.gradle/
+.gradle/
+.debbuild/
+dist/
+.lab/
+.assets-download/
+.patch_backup/
+__pycache__/
+*.pyc
+
+# 本机配置
+local.properties
+
+# 大体积内核二进制：单个 76–86 MB，超过 Gitee 单文件 50 MB 上限，
+# 改为发行版附件分发，用 tools/fetch_assets.sh 取回
+desktop/engine.zip
+desktop/engine-linux.zip
+android/app/src/main/jniLibs/*/libtomur_obscura.so
+
+# 签名密钥不公开（build_android.sh 会自动生成本地密钥）
+*.jks
+*.keystore
+
+# 系统杂项
+.DS_Store
+Thumbs.db

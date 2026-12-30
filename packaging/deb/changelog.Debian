@@ -1,0 +1,14 @@
+tomurbrowser (1.0.0) stable; urgency=medium
+
+  * Linux amd64 首个 DEB 发行版，与 Windows / Android 版同源同功能。
+  * 安装包内置官方 Obscura v0.3.0 渲染内核（Rust + V8）与 Noto Sans CJK 中文字体，
+    安装即用，无需下载或配置任何外部程序；不使用 Chromium / WebView2 / 系统网页组件。
+  * 首次运行自动把内核释放到 ~/.local/share/TomurBrowser/engine/v0.3.0-linux，
+    并补齐 ELF 可执行权限，随后在本机 127.0.0.1 拉起 CDP 服务。
+  * 关于面板绘制电磁波标志，标注波长 10 m → 0.1 m（30 MHz → 3 GHz）。
+  * 数据目录遵循 XDG 基础目录规范：~/.local/share/TomurBrowser。
+  * 提供 .desktop 启动器、hicolor 多尺寸图标、窗口图标与 AppStream 元数据；
+    支持 Exec=tomurbrowser %u 网址关联与「用托木尔浏览器打开」。
+  * 窗口 app_id 设为 tomurbrowser，任务栏 / Dock 可正确归组并显示图标。
+
+ -- Tomur Browser Project <tomur@localhost>  DATE_PLACEHOLDER

@@ -1,0 +1,33 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: Tomur Browser
+Upstream-Contact: Tomur Browser Project
+Source: https://github.com/h4ckf0r0day/obscura
+
+Files: *
+Copyright: 2026 Tomur Browser Project
+License: Apache-2.0
+ 托木尔浏览器桌面端（Rust + egui/eframe）。
+ 取名自新疆天山最高峰托木尔峰。
+ On Debian systems the full text of the Apache License 2.0 can be found in
+ `/usr/share/common-licenses/Apache-2.0'.
+
+Files: usr/lib/tomurbrowser/tomurbrowser
+Copyright: 2026 Tomur Browser Project
+           2026 Obscura contributors (Apache-2.0)
+License: Apache-2.0
+ 可执行文件内嵌官方 Obscura v0.3.0 渲染内核（Rust + V8）与中文字体，
+ 首次运行时释放到 ~/.local/share/TomurBrowser/engine/v0.3.0-linux。
+ 内核来源：https://github.com/h4ckf0r0day/obscura
+ On Debian systems the full text of the Apache License 2.0 can be found in
+ `/usr/share/common-licenses/Apache-2.0'.
+
+Files: usr/share/icons/hicolor/*/apps/tomurbrowser.png
+       usr/share/icons/hicolor/scalable/apps/tomurbrowser.svg
+Copyright: 2026 Tomur Browser Project
+License: Apache-2.0
+ 应用图标：橙色日轮 + 托木尔峰雪冠，与 Android 版启动图标一致。
+
+Comment:
+ 内嵌的 Noto Sans CJK SC 字体版权为 Google / Adobe，
+ 采用 SIL Open Font License 1.1（https://openfontlicense.org）。
+ 本软件不使用 Chromium、Edge WebView2 或任何系统自带网页组件渲染页面。

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="fx_surface">#FF1C1B22</color>
+    <color name="fx_toolbar">#FF2B2A33</color>
+    <color name="fx_toolbar_elevated">#FF3A3944</color>
+    <color name="fx_text">#FFFBF9F8</color>
+    <color name="fx_text_muted">#FFB3B1AD</color>
+    <color name="fx_accent">#FFA9C8FF</color>
+    <color name="fx_orange">#FFFF713A</color>
+    <color name="fx_green">#FF81D4A0</color>
+    <color name="fx_border">#FF45434F</color>
+</resources>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>tomurbrowser.desktop</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>Apache-2.0</project_license>
+  <name>Tomur Browser</name>
+  <name xml:lang="zh-CN">托木尔浏览器</name>
+  <summary>Firefox-style browser with a bundled Obscura rendering engine</summary>
+  <summary xml:lang="zh-CN">仿 Firefox 界面、安装包自带 Obscura 渲染内核的浏览器</summary>
+  <description>
+    <p>
+      Tomur Browser is a Firefox-style desktop browser named after Tomur Peak,
+      the highest summit of the Tianshan mountains in Xinjiang.
+      The official Obscura v0.3.0 rendering engine (Rust + V8) is bundled inside
+      the package, so it works right after installation without downloading or
+      configuring anything else. No Chromium, no WebView2, no system web component.
+    </p>
+    <p xml:lang="zh-CN">
+      托木尔浏览器取名自新疆天山最高峰托木尔峰，界面仿 Firefox。
+      安装包内置官方 Obscura v0.3.0 渲染内核（Rust + V8）与中文字体，
+      安装即用，无需另外下载或配置任何外部程序；
+      不使用 Chromium、Edge WebView2 或系统自带网页组件渲染任何页面。
+    </p>
+    <ul>
+      <li>Multi-tab browsing, bookmarks, history, private mode</li>
+      <li>Firefox-style settings centre with 8 sections</li>
+      <li>Page extraction: text / links / HTML</li>
+      <li>Bundled CJK font, Chinese pages render correctly out of the box</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">tomurbrowser.desktop</launchable>
+  <provides>
+    <binary>tomurbrowser</binary>
+    <mediatype>text/html</mediatype>
+    <mediatype>x-scheme-handler/http</mediatype>
+    <mediatype>x-scheme-handler/https</mediatype>
+  </provides>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="1.0.0" date="2026-12-30">
+      <description>
+        <p>Linux amd64 DEB release with the bundled Obscura v0.3.0 engine, CJK font,
+        application icon and desktop integration.</p>
+      </description>
+    </release>
+  </releases>
+</component>

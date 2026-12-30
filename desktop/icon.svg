@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 108 108">
+  <defs>
+    <clipPath id="squircle">
+      <rect x="0" y="0" width="108" height="108" rx="22" ry="22"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#squircle)">
+    <rect x="0" y="0" width="108" height="108" fill="#1C1B22"/>
+    <circle cx="54" cy="54" r="38" fill="#FF713A"/>
+    <path d="M16,76 L35,48 L54,76 Z" fill="#FFD8B8"/>
+    <path d="M54,76 L74,46 L92,76 Z" fill="#FFD8B8"/>
+    <path d="M22,82 L54,24 L86,82 Z" fill="#FFF6EE"/>
+    <path d="M54,24 L86,82 L60,82 L54,50 Z" fill="#E6F2FA"/>
+    <path d="M40,46 L54,24 L68,46 L60,41 L54,50 L48,41 Z" fill="#FFFFFF"/>
+  </g>
+</svg>

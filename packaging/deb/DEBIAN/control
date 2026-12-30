@@ -1,0 +1,24 @@
+Package: tomurbrowser
+Version: 1.0.0
+Section: web
+Priority: optional
+Architecture: amd64
+Maintainer: Tomur Browser Project <tomur@localhost>
+Installed-Size: 95136
+Depends: libc6 (>= 2.35), libgcc-s1 (>= 4.2), libgl1, libx11-6, libx11-xcb1, libxcb1, libxkbcommon0, libxkbcommon-x11-0, libxcursor1, libxi6
+Recommends: libgl1-mesa-dri, libwayland-client0, libwayland-egl1, libwayland-cursor0, libxrandr2, libxinerama1
+Provides: www-browser
+Homepage: https://github.com/h4ckf0r0day/obscura
+Description: 托木尔浏览器 —— 自带 Obscura 渲染内核的 Firefox 风格浏览器
+ 取名自新疆天山最高峰托木尔峰。用户界面仿 Firefox，渲染内核为官方
+ Obscura v0.3.0（Apache-2.0，Rust + V8），通过 Chrome DevTools Protocol 交互。
+ .
+ 安装包内置完整渲染内核与 Noto Sans CJK 中文字体，安装即用：
+ 首次运行自动释放到 ~/.local/share/TomurBrowser/engine 并在本机拉起 CDP 服务，
+ 无需另外下载、安装或配置任何外部程序。
+ .
+ 不使用 Chromium、Edge WebView2 或任何系统自带网页组件渲染页面。
+ .
+ 功能：多标签页、收藏夹、历史记录、无痕浏览、Firefox 风格设置中心（8 个分区）、
+ 前进/后退/刷新、鼠标点击与键盘输入转发、页面抓取（text / links / HTML）、
+ 会话恢复、跟踪保护、关于面板电磁波标志（波长 10 m → 0.1 m）。

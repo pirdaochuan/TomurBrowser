@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.TomurBrowser" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/fx_surface</item>
+        <item name="android:colorBackground">@color/fx_surface</item>
+        <item name="android:statusBarColor">@color/fx_surface</item>
+        <item name="android:navigationBarColor">@color/fx_toolbar</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
