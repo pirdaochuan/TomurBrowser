@@ -1,8 +1,8 @@
 #!/bin/bash
-# 从 Gitee / AtomGit 发行版附件取回渲染内核二进制（单个 76–93 MB，超过平台单文件上限，故不进 git）
+# 从 Gitee / AtomGit / GitHub 发行版附件取回渲染内核二进制（单个 76–93 MB，超过平台单文件上限，故不进 git）
 # 用法：bash tools/fetch_assets.sh [tag]      默认 tag=v2.4.0
 # 可选环境变量：TOMUR_OWNER=<用户名>（默认从 git remote 推断）
-#               TOMUR_HOST=gitee.com|atomgit.com（默认从 git remote 推断）
+#               TOMUR_HOST=gitee.com|atomgit.com|github.com（默认从 git remote 推断）
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 TAG="${1:-${TOMUR_TAG:-v2.4.0}}"
@@ -12,12 +12,13 @@ HOST="${TOMUR_HOST:-}"
 if [ -z "$HOST" ]; then
   case "$URL" in
     *atomgit.com*) HOST="atomgit.com" ;;
+    *github.com*)  HOST="github.com" ;;
     *) HOST="gitee.com" ;;
   esac
 fi
 OWNER="${TOMUR_OWNER:-${GITEE_OWNER:-}}"
 if [ -z "$OWNER" ]; then
-  OWNER="$(printf '%s' "$URL" | sed -E 's#^.*(gitee|atomgit)\.com[:/]##; s#/.*$##; s#\.git$##')"
+  OWNER="$(printf '%s' "$URL" | sed -E 's#^.*(gitee|atomgit|github)\.com[:/]##; s#/.*$##; s#\.git$##')"
 fi
 [ -n "$OWNER" ] || { echo "无法确定用户名，请设置 TOMUR_OWNER=<你的用户名>"; exit 1; }
 BASE="https://$HOST/$OWNER/TomurBrowser/releases/download/$TAG"
