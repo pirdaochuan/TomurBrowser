@@ -60,7 +60,7 @@
 
 ## 下载与安装
 
-三个安装包都在 **[发行版（Releases）](__RELEASES_URL__)** 页面，无需登录即可下载。
+三个安装包都在 **[发行版（Releases）](https://gitee.com/sj15305333087/TomurBrowser/releases)** 页面，无需登录即可下载。
 
 | 平台 | 文件 | 大小 | 安装方式 |
 |---|---|---|---|
@@ -93,7 +93,7 @@ X11 或 Wayland + OpenGL（Mesa 软件渲染 `llvmpipe` 也可）。依赖包普
 超过 Gitee 个人版单文件 50 MB 上限，因此放在发行版附件里，用一条命令取回：
 
 ```bash
-git clone https://gitee.com/__OWNER__/TomurBrowser.git
+git clone https://gitee.com/sj15305333087/TomurBrowser.git
 cd TomurBrowser
 bash tools/fetch_assets.sh        # 从发行版附件下载内核二进制到正确位置
 ```
