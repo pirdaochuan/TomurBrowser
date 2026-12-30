@@ -60,7 +60,7 @@
 
 ## 下载与安装
 
-三个安装包都在 **[发行版（Releases）](https://gitee.com/sj15305333087/TomurBrowser/releases)** 页面，无需登录即可下载。
+三个安装包都在发行版页面（**[Gitee](https://gitee.com/sj15305333087/TomurBrowser/releases)** · **[AtomGit](https://atomgit.com/piedaochuanlv/TomurBrowser/releases)**），无需登录即可下载。
 
 | 平台 | 文件 | 大小 | 安装方式 |
 |---|---|---|---|
@@ -89,13 +89,13 @@ X11 或 Wayland + OpenGL（Mesa 软件渲染 `llvmpipe` 也可）。依赖包普
 
 ## 从源码构建
 
-仓库只放**源码与小体积资产**（约 20 MB，克隆很快）。渲染内核二进制单个 76–83 MB，
-超过 Gitee 个人版单文件 50 MB 上限，因此放在发行版附件里，用一条命令取回：
+仓库只放**源码与小体积资产**（约 20 MB，克隆很快）。渲染内核二进制单个 76–86 MB，
+超过 Gitee / AtomGit 单文件上限，因此放在发行版附件里，用一条命令取回：
 
 ```bash
-git clone https://gitee.com/sj15305333087/TomurBrowser.git
+git clone https://gitee.com/sj15305333087/TomurBrowser.git        # AtomGit 镜像：https://atomgit.com/piedaochuanlv/TomurBrowser.git
 cd TomurBrowser
-bash tools/fetch_assets.sh        # 从发行版附件下载内核二进制到正确位置
+bash tools/fetch_assets.sh        # 从发行版附件下载内核二进制到正确位置（自动识别 Gitee / AtomGit 源）
 ```
 
 然后按平台构建：
